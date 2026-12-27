@@ -60,6 +60,11 @@ Reference firmware identification:
 
     MMDVM RB_STM32_DVM(446) 20260424 12.0000 MHz GitID #54520f1
 
+## Firmware flashing and recovery
+
+See the [Firmware flashing guide](FLASHING.md) for the
+hardware-specific update, verification and recovery procedure.
+
 ## Building on Debian / Ubuntu
 
 Install the ARM cross-compilation toolchain:
